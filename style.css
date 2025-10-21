@@ -1,0 +1,31 @@
+body{
+    background-color: lemonchiffon; text-align: center; font-size: x-large;
+}
+
+.a{
+    color: darkcyan;
+}
+
+.b{
+    color: gray;
+}
+
+.d{
+    color: rgb(100, 150, 200);
+}
+
+.e{
+    color: #ff6600;
+}
+
+.f{
+  color: mediumslateblue;  
+}
+
+.g{
+    background-color:#ff6600 ;
+    border: 6px solid orange;
+    padding: 30px;
+    display: inline-block;
+
+}
